@@ -1,0 +1,56 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* Heading styling */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Board styling */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+/* Cell styling */
+.cell {
+    width: 100px;
+    height: 100px;
+    font-size: 32px;
+    text-align: center;
+    line-height: 100px;
+    background-color: #c02108;
+    border: 2px solid #333;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Disabled cells after being selected */
+.cell.disabled {
+    cursor: not-allowed;
+    background-color: #199c35;
+}
+
+/* Result display styling */
+.result {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Restart button styling */
+.restart-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
